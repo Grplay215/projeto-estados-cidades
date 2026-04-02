@@ -34,7 +34,7 @@ const corsOptions = {
 app.use(cors(corsOptions))
 
 //import do arquivo de funções
-const estadoscidades = require('./modulo/funcoes.js')
+const estadoscidades = require('./modelo/funcoes.js')
 
 //Endpoint para listar os estados
 
